@@ -1,0 +1,163 @@
+﻿/* Base Styles */
+body {
+    background-color: #e6f0fa;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+/* Section: Header */
+.section-content {
+    background-color: #1154A3;
+    max-width: 1440px;
+    width: 100%;
+    height: 377px;
+    position: absolute;
+    top: -1px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.content-h1 {
+    width: 554px;
+    height: 48px;
+    position: absolute;
+    top: 79px;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 48px;
+    text-align: center;
+    letter-spacing: 0;
+}
+
+.content-p {
+    width: 600px;
+    height: 24px;
+    position: absolute;
+    top: 143px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: center;
+    letter-spacing: 0;
+}
+
+/* Section: Form Card */
+.form-card {
+    background: #FFFFFF;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    width: 721px;
+    position: absolute;
+    top: 247px;
+    box-shadow: 0px 8px 22px 2px #0000001F;
+    opacity: 1;
+    transform: rotate(0deg);
+}
+
+/* Left Side of Form */
+.form-section-left {
+    width: 100%;
+    padding: 32px 24px 32px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    opacity: 1;
+    transform: rotate(0deg);
+}
+
+    .form-section-left h5 {
+        color: #1154A3;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 28px;
+        text-align: start;
+        letter-spacing: 0;
+    }
+
+.form-section-label {
+    color: black;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0;
+}
+
+/* Right Side of Form */
+.form-section-right {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    opacity: 1;
+    transform: rotate(0deg);
+    position: relative;
+}
+
+    .form-section-right img {
+        position: absolute;
+        top: 71px;
+        left: 87px;
+        width: 186px;
+        height: 203px;
+        max-width: 100%;
+        opacity: 1;
+        transform: rotate(0deg);
+    }
+
+    .form-section-right h5 {
+        color: #1154A3;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 20px;
+        letter-spacing: 0;
+    }
+
+    .form-section-right p {
+        color: #5A5B5D;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 18px;
+        letter-spacing: 0;
+    }
+
+/* Buttons */
+.btn-calc {
+    background-color: #DA753C;
+    color: white;
+    border: none;
+}
+
+    .btn-calc:hover {
+        background-color: #c5652e;
+    }
+
+/* Result Panel */
+.result-panel {
+    width: 100%;
+    height: 472px;
+    background-color: #F2F3F6;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    opacity: 1;
+}
+
+/* Result Box */
+.result-box {
+    width: 100%;
+    height: 364px;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    opacity: 1;
+}
